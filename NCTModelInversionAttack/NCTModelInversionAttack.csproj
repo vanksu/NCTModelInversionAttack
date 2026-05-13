@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.ML.OnnxRuntime" Version="1.25.0" />
+    <PackageReference Include="NumSharp" Version="0.30.0" />
+    <PackageReference Include="System.Drawing.Common" Version="10.0.7" />
+    <PackageReference Include="TorchSharp" Version="0.106.0" />
+    <PackageReference Include="TorchSharp-cpu" Version="0.106.0" />
+    <PackageReference Include="WriteableBitmapEx" Version="1.6.11" />
+  </ItemGroup>
+
+</Project>
